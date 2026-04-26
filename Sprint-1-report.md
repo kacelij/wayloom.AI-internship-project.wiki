@@ -1,33 +1,49 @@
 Intended Progress
 
 The primary objective for Sprint 1 was to establish a functional local environment and begin the architectural assessment for Track A (AI Quality Control). Given the complexity of Wayloom’s dementia screening logic, we planned to focus on bridging the frontend to the backend while evaluating model performance.
+
 ● Broad Overview: Initializing the system framework, containerizing the environment, and beginning a feasibility study on architecture improvements and new LLM models (specifically testing the integration of Gemini as a primary model and Groq for low-latency inference).
+
 ● Joe Kaceli: Planned to define the “Gold Standard” metrics for AI response accuracy and begin the feasibility study for the AI Quality Control dashboard.
+
 ● Mohamed Alaoua: Planned to verify the FastAPI backend endpoints and ensure the MongoDB schema was optimized for storing screening logs.
+
 ● Taher Turki: Planned to containerize the entire stack and establish the authentication bridge between the Next.js frontend and the FastAPI backend.
 
 Progress Reflection
 
 Despite receiving a fundamentally broken and incomplete codebase, the team has successfully stabilized the infrastructure. We transformed a repository that would not compile into a fully containerized ecosystem.
+
 ● Broad Overview: We have successfully integrated the system, implemented architecture improvements to handle cross-origin authentication, and verified that the backend can now communicate with both Gemini and Groq.
+
 ● Joe Kaceli: Joe successfully mapped out the logic for the AI Quality Control architecture, ensuring that the infrastructure fixes support the upcoming prompt-auditing modules.
+
 ● Mohamed Alaoua: Mohamed validated the backend seeding process, confirming that the ROOT user and default plans were correctly injected into the database.
+
 ● Taher Turki: Taher implemented critical hotfixes, including recreating the missing lib directory architecture (api.ts, utils.ts, auth-context.tsx) and resolving the CRLF/LF line-ending conflicts preventing the backend from booting.
 
 Problems Encountered
 
 Our current progress was at a standstill for the vast majority of this sprint. This was not a failure of team effort, but a direct result of critical delays and missing assets from the sponsor side.
+
 ● Broad Overview: During the first week of the sprint, the sponsor was out of the country at a conference, making communication impossible. During the second week, code access was finally granted on Thursday—only 3 days before the deadline. Upon inspection, the provided code was “broken,” missing critical library folders (lib), Nginx configurations, and environment templates.
+
 ● Joe Kaceli: Joe noted that the lack of documentation regarding intended API paths resulted in “API Drift,” where the frontend was calling endpoints that did not exist in the backend.
+
 ● Mohamed Alaoua: Mohamed encountered significant health-check failures in Docker because the repository was missing a mongo-init.js file, which Docker incorrectly attempted to mount as a directory.
+
 ● Taher Turki: Taher had to manually recreate the entire library architecture and convert all entrypoint scripts from Windows (CRLF) to Linux (LF) format to allow the containers to start.
 
 Projected Progress
 
 Now that we have successfully “resuscitated” the platform, we are moving immediately into the core Track A requirements.
+
 ● Broad Overview: Sprint 2 will focus on testing new models (Gemini 3 Pro) for screening accuracy and building the Quality Control audit trail.
+
 ● Joe Kaceli: Will lead the effort in designing the Quality Control test suites to monitor for hallucinations in the AI’s results.
+
 ● Mohamed Alaoua: Will implement the “institution-request” endpoints and logging system.
+
 ● Taher Turki: Will focus on squashing the remaining 404 routing errors and finalizing the transition of the codebase to the university GitHub repository.
 
 Teamwork Reflections
