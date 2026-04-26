@@ -32,7 +32,7 @@ Despite the technical advancements, the team had to overcome several architectur
 
 🔍 Taher Turki: Had to address the total lack of traceability in the original system, making it impossible to determine which prompt version generated specific historical extractions.
 
-🚀** Projected Progress**
+🚀**Projected Progress**
 
 With the foundational AI quality control architecture in place, the team is set to expand the platform’s clinical utility.
 
