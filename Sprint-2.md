@@ -44,7 +44,7 @@ With the foundational AI quality control architecture in place, the team is set 
 
 🤖 Taher Turki: Planned to automate the prompt builder logic to programmatically assemble complex clinical assessment prompts.
 
-🤝** Teamwork Reflections**
+🤝**Teamwork Reflections**
 
 Communication and technical alignment have reached a peak this sprint, with the team utilizing Discord and WhatsApp for real-time problem-solving.
 
