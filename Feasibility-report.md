@@ -4,8 +4,12 @@
 Sprint | Goal | Key Deliverables
 
 Sprint 1 | Foundation | Local environment setup and prompt externalization.
+
 Sprint 2 | Versioning | Implementation of version identifiers and changelogs.
+
 Sprint 3 | Validation | Enforcement of strict JSON schemas via Pydantic.
+
 Sprint 4 | Testing | Development of the "Golden" test case evaluation harness.
+
 Sprint 5 | Handoff | Final results analysis and project documentation.
 
